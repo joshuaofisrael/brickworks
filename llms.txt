@@ -1,6 +1,6 @@
 # Mortar Smash (mortarsmash.com)
 
-> Mortar Smash (formerly titled Brickworks) is a free, plain-English guide for people interested in bricks: brick history, standard brick sizes (UK, US, German, Australian), bond patterns, how clay bricks are made, famous brick buildings, and how to care for and repoint brickwork. It also offers a free brick and mortar calculator and an original brick-smashing browser game of the same name. Guide text and bond diagrams are original. Illustrative photos on the mortar articles are AI-generated and labelled in their captions.
+> Mortar Smash (formerly titled Brickworks) is a free, plain-English guide for people interested in bricks: brick history, standard brick sizes (UK, US, German, Australian), bond patterns, how clay bricks are made, famous brick buildings, and how to care for and repoint brickwork. It also offers a free brick and mortar calculator and an original brick-smashing browser game of the same name. Guide text and bond diagrams are original. Illustrative photos carry a small Source link to the image policy.
 
 ## Guide
 - [Brick guide (home)](https://mortarsmash.com/): Overview of everything on the site, with an answer-first summary and FAQ.
@@ -12,6 +12,13 @@
 - [Brick care and repointing tips](https://mortarsmash.com/#care): Mortar choice, raking out, curing, gentle cleaning and fixing damp at the source.
 - [Brick FAQ](https://mortarsmash.com/#faq): Short answers on brick sizes, English versus Flemish bond, brickmaking and repointing mortar.
 
+- [Mortar types explained](https://mortarsmash.com/mortar-types-explained.html): ASTM C270 Types N, S, M, O and historic Type K, with volume ratios, laboratory strengths, and why too-hard mortar spalls historic brick.
+- [Tuckpointing and repointing brick](https://mortarsmash.com/tuckpointing-and-repointing-brick.html): Cut depth 2 to 2½ times joint width, lime vs portland matching, ¼ inch lifts, curing mist, from NPS Brief 2 and BIA notes.
+- [Brick efflorescence causes and removal](https://mortarsmash.com/brick-efflorescence-causes-and-removal.html): Salt migration, dry brushing vs mild acid risks, and stopping moisture entry, from BIA Technical Notes 23A and 20.
+- [Spalling brick repair](https://mortarsmash.com/spalling-brick-repair.html): Freeze-thaw, sealers that trap moisture, and when to replace individual bricks vs rebuild.
+- [DIY mortar mixing calculator](https://mortarsmash.com/diy-mortar-mixing-calculator.html): Volume mix calculator plus sand-to-cement ratios, water consistency, retempering, and hot vs cold weather working time.
+- [Brick retaining wall drainage](https://mortarsmash.com/brick-retaining-wall-drainage.html): Footings below the frost line, weeps, gravel backfill, and common failure modes.
+- [Matching historic brick and lime mortar](https://mortarsmash.com/matching-historic-brick-lime-mortar.html): NHL vs modern Type N, and how to test existing mortar hardness.
 - [Mortar types N, S, M and O](https://mortarsmash.com/mortar-types-n-s-m-o.html): BIA Technical Note 8 (March 2020) laboratory minimums: Type M 2,500 psi, S 1,800, N 750, O 350. Field cubes are not the compliance test. Cement-lime sand is 2½ to 3 times the cementitious volume. Sources re-read 21 November 2026.
 - [Lime vs cement mortar](https://mortarsmash.com/lime-vs-cement-mortar.html): Lime, NHL and Portland cement binders compared; when soft brick needs lime; cement-lime Type N/S as the practical middle; curing differences.
 - [How to mix mortar](https://mortarsmash.com/how-to-mix-mortar.html): Cement-lime Type N at 1 part lime takes 5 to 6 parts sand (BIA Technical Note 8, Table 1). Mix to the wettest workable consistency, retemper evaporated water, and use the batch within 2½ hours (2 hours in hot weather). Sources re-read 21 November 2026.
@@ -55,8 +62,8 @@
 - [Privacy Policy](https://mortarsmash.com/privacy.html): Contact form via FormSubmit used only to reply; Google Analytics; Google AdSense cookies and third-party ad vendors, with opt-out at https://adssettings.google.com; cookieless Cloudflare Web Analytics; game best score stays on your device.
 - [Disclaimer](https://mortarsmash.com/disclaimer.html): Accuracy, no professional relationship, calculator estimates, Google AdSense ads are not endorsements, no affiliate links.
 - [Editorial and sourcing policy](https://mortarsmash.com/editorial-policy.html): What a number has to come from, who the Mortar Smash editorial team byline is, how a page is re-checked, and how to send a correction.
-- [Advertising disclosure](https://mortarsmash.com/disclosure.html): Google AdSense advertising, with a pointer to the editorial and sourcing policy. AI-generated photos are credited on the image policy.
-- [Image policy](https://mortarsmash.com/image-policy.html): AI-generated article photos are labeled in the caption, which links here. The photos illustrate an idea and are not a record of a job, product, or measured mix.
+- [Advertising disclosure](https://mortarsmash.com/disclosure.html): Google AdSense advertising, with a pointer to the editorial and sourcing policy. Photo credits sit on the image policy.
+- [Image policy](https://mortarsmash.com/image-policy/): Illustrative photographs are credited with a Source link. The photos illustrate an idea and are not a record of a job, product, or measured mix.
 - [Brick expansion joint spacing](https://mortarsmash.com/brick-expansion-joint-spacing.html): Vertical joints no more than 25 ft apart (20 ft with multiple openings), corner and shelf angle rules, sealant and the spacing formula, from BIA Technical Note 18A and IMI.
 - [Brick wall ties](https://mortarsmash.com/brick-wall-ties.html): Veneer over wood studs needs at least one tie per 2.67 sq ft, max 32 in horizontal and 24 in vertical (IRC), extra ties at openings; tie types, 1 1/2 in embedment, no drips and corrosion protection, from BIA Technical Notes 28 and 44B and CMHA TEK 12-01B.
 - [Which bricks and mortar below the DPC](https://mortarsmash.com/brickwork-below-dpc.html): F2,S2 or engineering bricks below the damp proof course, at least M6 mortar for F2,S2 facing brick and M12 for engineering brick courses on exposed work, sulfate resisting cement where ground requires, DPC 150 mm above ground (England), from the BDA, Premier Guarantee, Michelmersh and Approved Document C.
