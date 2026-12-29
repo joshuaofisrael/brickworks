@@ -60,6 +60,8 @@
 - [Brick expansion joint spacing](https://mortarsmash.com/brick-expansion-joint-spacing.html): Vertical joints no more than 25 ft apart (20 ft with multiple openings), corner and shelf angle rules, sealant and the spacing formula, from BIA Technical Note 18A and IMI.
 - [Brick wall ties](https://mortarsmash.com/brick-wall-ties.html): Veneer over wood studs needs at least one tie per 2.67 sq ft, max 32 in horizontal and 24 in vertical (IRC), extra ties at openings; tie types, 1 1/2 in embedment, no drips and corrosion protection, from BIA Technical Notes 28 and 44B and CMHA TEK 12-01B.
 - [Which bricks and mortar below the DPC](https://mortarsmash.com/brickwork-below-dpc.html): F2,S2 or engineering bricks below the damp proof course, at least M6 mortar for F2,S2 facing brick and M12 for engineering brick courses on exposed work, sulfate resisting cement where ground requires, DPC 150 mm above ground (England), from the BDA, Premier Guarantee, Michelmersh and Approved Document C.
+- [Brick wall flashing](https://mortarsmash.com/brick-wall-flashing.html): Through-wall flashing locations, 8 in up the backing, 6 in laps, 1 in end dams, and weeps on the flashing, from BIA Technical Notes 7, 7A and 7B (November 2017).
+- [How many bricks per square foot](https://mortarsmash.com/how-many-bricks-per-square-foot.html): BIA Technical Note 10 lists 6.75 US modular bricks per square foot with a 3/8 in joint, before waste. UK single-leaf walls are about 60 bricks per m².
 
 ## Optional
 - [Sitemap](https://mortarsmash.com/sitemap.xml): All indexable pages.
