@@ -1,0 +1,8 @@
+{
+  "name": "brickworks",
+  "private": true,
+  "description": "mortarsmash.com static site (Joshua Israel Ventures LLC)",
+  "scripts": {
+    "legal-gate-tests": "node legal-gate-tests/run-checks.mjs"
+  }
+}

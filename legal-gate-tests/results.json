@@ -1,0 +1,368 @@
+{
+  "generatedAt": "2027-01-01T02:37:42.383Z",
+  "localBase": "http://127.0.0.1:37483",
+  "note": "EEA locale/timezone used; real geo-IP cannot be simulated. GPC mocked via navigator.globalPrivacyControl; Sec-GPC header also sent.",
+  "legalPages": [
+    {
+      "file": "privacy.html",
+      "present": true,
+      "size": 10442,
+      "missingPatterns": [],
+      "status": "no finding"
+    },
+    {
+      "file": "terms.html",
+      "present": true,
+      "size": 7310,
+      "missingPatterns": [],
+      "status": "no finding"
+    },
+    {
+      "file": "disclaimer.html",
+      "present": true,
+      "size": 5951,
+      "missingPatterns": [],
+      "status": "no finding"
+    },
+    {
+      "file": "disclosure.html",
+      "present": true,
+      "size": 5133,
+      "missingPatterns": [],
+      "status": "no finding"
+    },
+    {
+      "file": "contact.html",
+      "present": true,
+      "size": 4600,
+      "missingPatterns": [],
+      "status": "no finding"
+    },
+    {
+      "file": "about.html",
+      "present": true,
+      "size": 5411,
+      "missingPatterns": [],
+      "status": "no finding"
+    },
+    {
+      "file": "image-policy.html",
+      "present": true,
+      "size": 5955,
+      "missingPatterns": [],
+      "status": "no finding"
+    },
+    {
+      "file": "editorial-policy.html",
+      "present": true,
+      "size": 7626,
+      "missingPatterns": [],
+      "status": "no finding"
+    },
+    {
+      "file": "ads.txt",
+      "present": true,
+      "size": 0,
+      "missingPatterns": [],
+      "status": "no finding"
+    }
+  ],
+  "failClosed": [
+    {
+      "name": "valid",
+      "args": [
+        215,
+        102.5,
+        65,
+        10
+      ],
+      "expectFail": false,
+      "failed": false,
+      "pass": true
+    },
+    {
+      "name": "NaN length",
+      "args": [
+        null,
+        102.5,
+        65,
+        10
+      ],
+      "expectFail": true,
+      "failed": true,
+      "pass": true
+    },
+    {
+      "name": "zero width",
+      "args": [
+        215,
+        0,
+        65,
+        10
+      ],
+      "expectFail": true,
+      "failed": true,
+      "pass": true
+    },
+    {
+      "name": "negative joint",
+      "args": [
+        215,
+        102.5,
+        65,
+        -1
+      ],
+      "expectFail": true,
+      "failed": true,
+      "pass": true
+    }
+  ],
+  "calculatorSmoke": {
+    "bricksToOrderSample": "623",
+    "failClosedMessage": "Cannot estimate: brick length, width and height must be known and greater than zero; joint must be a known non-negative number.",
+    "footingHoldPresent": true,
+    "footingDefaultsAbsent": true
+  },
+  "consent": {
+    "local_US": {
+      "label": "local_US",
+      "locale": "en-US",
+      "timezoneId": "America/New_York",
+      "headers": {},
+      "mockGpc": false,
+      "steps": [
+        {
+          "tag": "1_first_load_before_interaction",
+          "trackingRequests": [],
+          "cookies": [],
+          "localStorage": {},
+          "bannerVisible": true,
+          "hitCursor": 0
+        },
+        {
+          "tag": "2_after_reject",
+          "trackingRequests": [],
+          "cookies": [],
+          "localStorage": {
+            "ms_consent_v1": "rejected"
+          },
+          "bannerVisible": false,
+          "hitCursor": 0
+        },
+        {
+          "tag": "3_after_withdraw",
+          "trackingRequests": [],
+          "cookies": [],
+          "localStorage": {},
+          "bannerVisible": true,
+          "hitCursor": 0
+        },
+        {
+          "tag": "4_after_accept",
+          "trackingRequests": [
+            "https://www.googletagmanager.com/gtag/js?id=G-K96BEV0F33",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://cloudflareinsights.com/cdn-cgi/rum",
+            "https://www.google-analytics.com/g/collect?v=2&tid=G-K96BEV0F33&gtm=45je6cg1v9285406527za208zd9285406527xf1&_p=1798771065757&gcs=G101&gcd=13m3n3m3m5l1&npa=1&dma_cps=-&dma=0&cid=2027636181.1798771066&frm=0&ngs=1&pscdl=denied&rcb=9&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~119404696~120385422~121049589~124896446~125040403~125040411&sid=1798771065&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Findex.html&dt=Brick%20Guide%3A%20History%2C%20Sizes%2C%20Bonds%20%26%20Care%20%7C%20Mortar%20Smash&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=3112"
+          ],
+          "cookies": [
+            {
+              "name": "_ga",
+              "domain": "127.0.0.1"
+            },
+            {
+              "name": "_ga_K96BEV0F33",
+              "domain": "127.0.0.1"
+            }
+          ],
+          "localStorage": {
+            "ms_consent_v1": "accepted"
+          },
+          "bannerVisible": false,
+          "hitCursor": 4
+        }
+      ],
+      "acceptRejectGeometry": {
+        "accept": {
+          "w": 112,
+          "h": 49
+        },
+        "reject": {
+          "w": 112,
+          "h": 49
+        }
+      }
+    },
+    "local_EEA_like": {
+      "label": "local_EEA_like",
+      "locale": "de-DE",
+      "timezoneId": "Europe/Berlin",
+      "headers": {},
+      "mockGpc": false,
+      "steps": [
+        {
+          "tag": "1_first_load_before_interaction",
+          "trackingRequests": [],
+          "cookies": [],
+          "localStorage": {},
+          "bannerVisible": true,
+          "hitCursor": 0
+        },
+        {
+          "tag": "2_after_reject",
+          "trackingRequests": [],
+          "cookies": [],
+          "localStorage": {
+            "ms_consent_v1": "rejected"
+          },
+          "bannerVisible": false,
+          "hitCursor": 0
+        },
+        {
+          "tag": "3_after_withdraw",
+          "trackingRequests": [],
+          "cookies": [],
+          "localStorage": {},
+          "bannerVisible": true,
+          "hitCursor": 0
+        },
+        {
+          "tag": "4_after_accept",
+          "trackingRequests": [
+            "https://www.googletagmanager.com/gtag/js?id=G-K96BEV0F33",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://cloudflareinsights.com/cdn-cgi/rum",
+            "https://www.google-analytics.com/g/collect?v=2&tid=G-K96BEV0F33&gtm=45je6cg1v9285406527za208zd9285406527xf1&_p=1798771070573&gcs=G101&gcd=13m3n3m3m5l1&npa=1&dma_cps=-&dma=0&cid=2118746339.1798771071&frm=0&ngs=1&pscdl=denied&rcb=12&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=de-de&_s=1&tag_exp=115938466~115938468~120385423~121049589~124896445~125040403~125040411&sid=1798771070&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Findex.html&dt=Brick%20Guide%3A%20History%2C%20Sizes%2C%20Bonds%20%26%20Care%20%7C%20Mortar%20Smash&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=3089"
+          ],
+          "cookies": [
+            {
+              "name": "_ga",
+              "domain": "127.0.0.1"
+            },
+            {
+              "name": "_ga_K96BEV0F33",
+              "domain": "127.0.0.1"
+            }
+          ],
+          "localStorage": {
+            "ms_consent_v1": "accepted"
+          },
+          "bannerVisible": false,
+          "hitCursor": 4
+        }
+      ],
+      "acceptRejectGeometry": {
+        "accept": {
+          "w": 112,
+          "h": 49
+        },
+        "reject": {
+          "w": 112,
+          "h": 49
+        }
+      }
+    },
+    "local_GPC": {
+      "label": "local_GPC",
+      "locale": "en-US",
+      "timezoneId": "America/New_York",
+      "headers": {
+        "Sec-GPC": "1"
+      },
+      "mockGpc": true,
+      "steps": [
+        {
+          "tag": "1_first_load_before_interaction",
+          "trackingRequests": [],
+          "cookies": [],
+          "localStorage": {
+            "ms_consent_v1": "rejected"
+          },
+          "bannerVisible": false,
+          "hitCursor": 0
+        },
+        {
+          "tag": "gpc_auto_reject_state",
+          "trackingRequests": [],
+          "cookies": [],
+          "localStorage": {
+            "ms_consent_v1": "rejected"
+          },
+          "bannerVisible": false,
+          "hitCursor": 0
+        }
+      ]
+    },
+    "live_US_baseline": {
+      "label": "live_US_baseline",
+      "locale": "en-US",
+      "timezoneId": "America/New_York",
+      "headers": {},
+      "mockGpc": false,
+      "steps": [
+        {
+          "tag": "1_first_load_before_interaction",
+          "trackingRequests": [
+            "https://www.googletagmanager.com/gtag/js?id=G-K96BEV0F33",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "https://www.google-analytics.com/g/collect?v=2&tid=G-K96BEV0F33&gtm=45je6cg1v9285406527za208zd9285406527xf1&_p=1798771074206&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=431337796.1798771074&frm=0&ngs=1&pscdl=noapi&rcb=17&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120385422~121049589~124411063~125040403~125040411&sid=1798771074&sct=1&seg=0&dl=https%3A%2F%2Fmortarsmash.com%2F&dt=Brick%20Guide%3A%20History%2C%20Sizes%2C%20Bonds%20%26%20Care%20%7C%20Mortar%20Smash&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=358",
+            "https://cloudflareinsights.com/cdn-cgi/rum"
+          ],
+          "cookies": [
+            {
+              "name": "_ga_K96BEV0F33",
+              "domain": ".mortarsmash.com"
+            },
+            {
+              "name": "_ga",
+              "domain": ".mortarsmash.com"
+            }
+          ],
+          "localStorage": {},
+          "bannerVisible": false,
+          "hitCursor": 5
+        },
+        {
+          "tag": "note",
+          "note": "No consent banner (live ungated baseline expected before deploy)"
+        }
+      ]
+    }
+  },
+  "axe": [
+    {
+      "path": "/index.html",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 9
+        }
+      ]
+    },
+    {
+      "path": "/brick-calculator.html",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 22
+        }
+      ]
+    },
+    {
+      "path": "/privacy.html",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 23
+        }
+      ]
+    }
+  ]
+}
