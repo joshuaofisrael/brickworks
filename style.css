@@ -49,3 +49,17 @@ footer .legal a:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
 .compare-box ul{margin:.35rem 0 0;padding-left:1.15rem}
 .compare-box a{color:var(--brick)}
 @media (max-width:640px){.next-reads ul{grid-template-columns:1fr}}
+
+/* Consent banner (legal-gate-2027-01) */
+#ms-consent-banner{position:fixed;z-index:9999;left:0;right:0;bottom:0;background:#3b2a24;color:#fff;padding:1rem;box-shadow:0 -4px 16px #0004}
+#ms-consent-banner[hidden]{display:none!important}
+.ms-consent-inner{max-width:960px;margin:0 auto}
+.ms-consent-inner a{color:#f2c14e}
+.ms-consent-inner p{margin:.35rem 0;max-width:70ch}
+.ms-consent-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.7rem}
+.ms-consent-btn{font:inherit;padding:.55rem 1.1rem;border:2px solid #fff;background:transparent;color:#fff;border-radius:4px;cursor:pointer;min-width:7rem}
+.ms-consent-accept{background:#f2c14e;color:#3b2a24;border-color:#f2c14e;font-weight:bold}
+.ms-consent-btn:focus-visible{outline:3px solid #f2c14e;outline-offset:2px}
+.ms-consent-accept:focus-visible{outline-color:#fff}
+.hold{background:#fff;border-left:6px solid var(--brick);padding:.9rem 1rem;margin:1rem 0;border-radius:4px}
+.estimate-banner{background:#fff8e8;border:1px solid #c9bba6;padding:.75rem 1rem;margin:0 0 1rem;border-radius:4px}
